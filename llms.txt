@@ -1,0 +1,18 @@
+# homereserve.co.kr 분양 안내 포털
+
+> homereserve.co.kr은 현재 분양 중인 단지의 안내와 모델하우스 방문예약을 한 곳에서 확인하는 분양 안내 포털입니다. 대표문의 1800-6589.
+
+- 사이트: https://homereserve.co.kr/
+- 대표번호(방문예약·분양문의): 1800-6589
+- 언어: 한국어 (ko-KR)
+- 최종 갱신: 2026-12-22
+
+## 현재 분양 단지
+
+- 송암공원 중흥S클래스 SK뷰 (SK VIEW): https://homereserve.co.kr/songam/
+  - 위치: 광주광역시 남구 송하동 177-5번지 일원
+  - 규모: 지하 3층~지상 27층 17개동 총 1,575세대
+  - 주택형: 전용 84㎡A·84㎡B·84㎡C, 108㎡
+  - 입주예정: 2027년 12월
+  - 방문예약: https://homereserve.co.kr/songam/#contact-section
+- 자세한 단지별 안내는 https://homereserve.co.kr/songam/llms.txt 참고.
